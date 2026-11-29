@@ -6,8 +6,8 @@
   },
   "snapshot": {
     "repo": "https://cnb.cool/echobird/codex-plugins.git",
-    "commitDate": "2026-10-19 00:06:06 +0800",
-    "entries": 192
+    "commitDate": "2026-11-23 22:02:39 +0800",
+    "entries": 193
   },
   "marketplace": {
     "name": "openai-curated-zh",
@@ -458,7 +458,7 @@
     {
       "name": "aws-core",
       "origin": "upstream",
-      "inMain": false,
+      "inMain": true,
       "inApi": true,
       "missing": true,
       "displayName": "aws-core",
