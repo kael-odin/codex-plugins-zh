@@ -31,7 +31,7 @@
    ```text
    https://github.com/kael-odin/codex-plugins-zh.git
    ```
-3. 重开会话 → 插件列表出现「**Codex 官方插件 · 中文版**」（192 条清单 / 189 个可装插件，含 API 版清单 `openai-api-curated-zh`）
+3. 重开会话 → 插件列表出现「**Codex 官方插件 · 中文版**」（193 条清单 / 189 个可装插件，含 API 版清单 `openai-api-curated-zh`）
 
 命令行等价：
 
@@ -62,7 +62,7 @@ claude plugin marketplace update openai-curated-zh
 | 数据源 | 数量 | 角色 | 新鲜度 |
 | --- | --- | --- | --- |
 | [openai/plugins](https://github.com/openai/plugins)（git） | 62 插件 / 65 清单条目 | **权威源**，逐字节无损对账，每日 CI 跟进 | 实时 |
-| 完整 curated 目录快照（[echobird/codex-plugins](https://cnb.cool/echobird/codex-plugins)） | +127 插件（合计 192 条目） | 官方**远程 curated 目录**（仅 ChatGPT 账号认证可拉，`api key auth is not supported`）的社区快照 | 社区维护，不定期；站点上按快照仓提交日标注 |
+| 完整 curated 目录快照（[echobird/codex-plugins](https://cnb.cool/echobird/codex-plugins)） | +127 插件（合计 193 条目） | 官方**远程 curated 目录**（仅 ChatGPT 账号认证可拉，`api key auth is not supported`）的社区快照 | 社区维护，不定期；站点上按快照仓提交日标注 |
 | [Source-blip 中文导航](https://github.com/Source-blip/codex-plugin-chinese-navigation) 数据集（MIT） | 1,505 应用/连接器 + 1,702 图标 + 中文别名 | 站点「应用与连接器」分区，`tools/extract-apps.mjs` 整包抽取 | 2026-07-15 |
 
 每一份都在站点上标注来源与快照日期，绝不冒充实时。上游若在 git 上发布新插件，次日自动进中文市场；快照区何时刷新取决于上游社区仓库。
